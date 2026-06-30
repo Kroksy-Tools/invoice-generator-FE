@@ -232,7 +232,7 @@ export default function App() {
   if (loading) {
     return (
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100vh' }}>
-        <p style={{ color: 'var(--text-muted)' }}>Loading…</p>
+        <p style={{ color: '#A8A29A', fontFamily: "'SF Mono', ui-monospace, Menlo, monospace", fontSize: 13, letterSpacing: '0.06em' }}>Loading…</p>
       </div>
     )
   }
@@ -242,8 +242,8 @@ export default function App() {
       {/* ── Sidebar ── */}
       <aside className="app-sidebar no-print">
         <div className="sidebar-brand">
-          <span className="app-dot" />
-          Invoice Generator
+          <span className="sidebar-brand-name">Kroksy</span>
+          <span className="sidebar-brand-label">Invoice</span>
         </div>
 
         <nav className="sidebar-nav">

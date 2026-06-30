@@ -31,8 +31,8 @@ export default function LoginView() {
     <div className="login-outer">
       <div className="login-card">
         <div className="sidebar-brand" style={{ justifyContent: 'center', marginBottom: '1.5rem' }}>
-          <span className="app-dot" />
-          Invoice Generator
+          <span className="sidebar-brand-name">Kroksy</span>
+          <span className="sidebar-brand-label">Invoice</span>
         </div>
 
         <div className="login-tabs">
